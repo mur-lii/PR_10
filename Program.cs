@@ -130,15 +130,32 @@ namespace PR_10
                             while (!isLeftValid)
                             {
                                 Console.Write("Введите левую границу диапазона, a: ");
-                                try { left = Int32.Parse(Console.ReadLine()); isLeftValid = true; }
-                                catch { Console.ForegroundColor = ConsoleColor.Red; Console.WriteLine("Ошибка ввода."); Console.ForegroundColor = ConsoleColor.White; }
+                                try 
+                                { 
+                                    left = Int32.Parse(Console.ReadLine()); 
+                                    isLeftValid = true; 
+                                }
+                                catch 
+                                { 
+                                    Console.ForegroundColor = ConsoleColor.Red; 
+                                    Console.WriteLine("Ошибка ввода."); 
+                                    Console.ForegroundColor = ConsoleColor.White; 
+                                }
                             }
                             isRightValid = false;
                             while (!isRightValid)
                             {
                                 Console.Write("Введите правую границу диапазона, b: ");
-                                try { right = Int32.Parse(Console.ReadLine()); isRightValid = true; }
-                                catch { Console.ForegroundColor = ConsoleColor.Red; Console.WriteLine("Ошибка ввода."); Console.ForegroundColor = ConsoleColor.White; }
+                                try 
+                                { 
+                                    right = Int32.Parse(Console.ReadLine()); 
+                                    isRightValid = true; 
+                                }
+                                catch 
+                                { Console.ForegroundColor = ConsoleColor.Red; 
+                                 Console.WriteLine("Ошибка ввода."); 
+                                 Console.ForegroundColor = ConsoleColor.White; 
+                                }
                             }
                         }
 
